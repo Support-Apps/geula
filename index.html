@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✡️ כפתורי גאולה ותיקון</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Heebo', sans-serif;
+        }
+        
+        body {
+            background: #FFF5F7;
+            min-height: 100vh;
+            color: #333;
+        }
+        
+        .bsd {
+            position: fixed;
+            top: 10px;
+            right: 15px;
+            color: #D4A574;
+            font-size: 0.9em;
+            z-index: 200;
+            background: #FFF5F7;
+            padding: 5px 10px;
+            border-radius: 10px;
+        }
+        
+        .header {
+            text-align: center;
+            padding: 50px 20px 15px;
+        }
+        
+        .header h1 {
+            font-size: 1.6em;
+            color: #D4A574;
+            margin-bottom: 5px;
+        }
+        
+        .tabs-container {
+            display: flex;
+            overflow-x: auto;
+            padding: 10px 15px;
+            gap: 8px;
+            background: #fff;
+            border-bottom: 2px solid #FFE4EC;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .tab-btn {
+            flex-shrink: 0;
+            padding: 10px 16px;
+            border: 2px solid #FFB6C1;
+            border-radius: 20px;
+            background: #fff;
+            color: #666;
+            font-size: 0.9em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+        
+        .tab-btn:hover {
+            background: #FFF0F3;
+        }
+        
+        .tab-btn.active {
+            background: #FFB6C1;
+            color: #fff;
+            border-color: #FFB6C1;
+        }
+        
+        .tab-content {
+            display: none;
+            padding: 20px;
+            padding-bottom: 100px;
+            animation: fadeIn 0.3s ease;
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .intro-section {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        
+        .intro-title {
+            font-size: 1.4em;
+            color: #D4A574;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .intro-text {
+            background: #fff;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 15px;
+            line-height: 1.8;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .intro-text h3 {
+            color: #D4A574;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        
+        .intro-text p {
+            color: #666;
+            margin-bottom: 10px;
+        }
+        
+        .intro-text ul {
+            color: #666;
+            padding-right: 20px;
+        }
+        
+        .intro-text li {
+            margin-bottom: 8px;
+        }
+        
+        .main-icon {
+            font-size: 60px;
+            text-align: center;
+            display: block;
+            margin: 20px 0;
+        }
+        
+        .start-btn {
+            display: block;
+            width: 100%;
+            max-width: 400px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #D4A574;
+            border: none;
+            border-radius: 20px;
+            color: #fff;
+            font-size: 1.2em;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(212, 165, 116, 0.4);
+            transition: all 0.3s ease;
+        }
+        
+        .start-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(212, 165, 116, 0.5);
+        }
+        
+        .affirmation-box {
+            background: #fff;
+            border: 2px solid #D4A574;
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 400px;
+            text-align: center;
+        }
+        
+        .affirmation-text {
+            font-size: 1.1em;
+            color: #D4A574;
+            line-height: 1.6;
+            font-weight: 500;
+        }
+        
+        .section-title {
+            text-align: center;
+            color: #D4A574;
+            font-size: 1.2em;
+            margin: 25px 0 15px;
+            padding: 10px;
+            background: #fff;
+            border-radius: 15px;
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .single-button {
+            display: block;
+            width: 100%;
+            max-width: 400px;
+            margin: 0 auto 15px;
+        }
+        
+        .power-button {
+            background: #fff;
+            border: 2px solid #FFB6C1;
+            border-radius: 15px;
+            padding: 18px 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            width: 100%;
+        }
+        
+        .power-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(255, 182, 193, 0.3);
+            background: #FFF0F3;
+        }
+        
+        .power-button.mint { border-color: #B8E6D4; }
+        .power-button.mint:hover { background: #F0FFF8; }
+        
+        .power-button.gold { border-color: #D4A574; }
+        .power-button.gold:hover { background: #FFFAF5; }
+        
+        .button-icon {
+            font-size: 35px;
+            margin-bottom: 8px;
+            display: block;
+        }
+        
+        .button-title {
+            font-size: 1.05em;
+            font-weight: 700;
+            color: #333;
+        }
+        
+        .overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: #FFF5F7;
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 20px;
+            overflow-y: auto;
+        }
+        
+        .overlay.active {
+            display: flex;
+        }
+        
+        .overlay-content {
+            text-align: center;
+            max-width: 350px;
+            width: 100%;
+        }
+        
+        .close-overlay {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background: #FFB6C1;
+            border: none;
+            color: #fff;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 20px;
+            cursor: pointer;
+            z-index: 1001;
+        }
+        
+        .animation-icon {
+            font-size: 70px;
+            margin-bottom: 25px;
+        }
+        
+        .animation-text {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+            min-height: 60px;
+            color: #333;
+            line-height: 1.5;
+        }
+        
+        .progress-bar {
+            width: 100%;
+            height: 12px;
+            background: #FFE4EC;
+            border-radius: 6px;
+            overflow: hidden;
+            margin-bottom: 25px;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            width: 0%;
+            border-radius: 6px;
+            transition: width 0.5s ease;
+            background: #B8E6D4;
+        }
+        
+        .install-btn {
+            background: #B8E6D4;
+            border: none;
+            color: #333;
+            padding: 15px 35px;
+            border-radius: 25px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .install-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(184, 230, 212, 0.5);
+        }
+        
+        .install-btn:disabled {
+            background: #ddd;
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        .completion-message {
+            display: none;
+            padding: 20px;
+            background: #fff;
+            border: 2px solid #B8E6D4;
+            border-radius: 15px;
+            margin-top: 20px;
+        }
+        
+        .completion-message.show {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+    </style>
+</head>
+<body>
+    <div class="bsd">בס"ד</div>
+    
+    <div class="header">
+        <h1>✡️ כפתורי גאולה ותיקון</h1>
+    </div>
+    
+    <div class="tabs-container">
+        <button class="tab-btn active" onclick="showTab('intro')">🏠 מבוא</button>
+        <button class="tab-btn" onclick="showTab('geula')">🕊️ גאולה ואחדות</button>
+        <button class="tab-btn" onclick="showTab('galut')">🌅 מגלות לגאולה</button>
+        <button class="tab-btn" onclick="showTab('dibur')">💬 תיקון הדיבור</button>
+        <button class="tab-btn" onclick="showTab('mitzvot')">✨ הלכות ומצוות</button>
+    </div>
+    
+    <!-- מבוא -->
+    <div id="intro" class="tab-content active">
+        <div class="intro-section">
+            <div class="main-icon">✡️</div>
+            <div class="intro-title">ברוכים הבאים לאפליקצית הגאולה</div>
+            
+            <div class="intro-text">
+                <h3>🌟 מהי מטרת האפליקציה?</h3>
+                <p>אפליקציה רוחנית לתיקון העולם במלכות שד-י. כל כפתור מפעיל תהליך של כוונה, תפילה והשפעה רוחנית על המציאות.</p>
+            </div>
+            
+            <div class="intro-text">
+                <h3>⚙️ איך זה עובד?</h3>
+                <p>כל תהליך מורכב מ-10 שלבים של 4 שניות כל אחד (40 שניות סה"כ). התהליך מראה את המסע הרוחני מההתחלה ועד ההשלמה.</p>
+                <p>העיקרון המרכזי: כשמסירים משהו שלילי - ממלאים את המקום בחיובי.</p>
+            </div>
+            
+            <div class="intro-text">
+                <h3>📑 הלשוניות באפליקציה:</h3>
+                <ul>
+                    <li><strong>גאולה ואחדות</strong> - אחדות עם ישראל, משיח, יחוד ה'</li>
+                    <li><strong>מגלות לגאולה</strong> - הסרת הגלות והפיכתה לגאולת הדעת</li>
+                    <li><strong>תיקון הדיבור</strong> - לשון הרע לדיבור טוב, הבל פה</li>
+                    <li><strong>הלכות ומצוות</strong> - קיום הלכות והולכת האור, מצוות וצוותא</li>
+                </ul>
+            </div>
+            
+            <div class="affirmation-box">
+                <div class="affirmation-text">
+                    💜 בְּכָל יוֹם אֲחַכֶּה לוֹ שֶׁיָּבוֹא
+                </div>
+            </div>
+            
+            <button class="start-btn" onclick="goToGeula()">
+                ✨ מעבר לגאולה
+            </button>
+        </div>
+    </div>
+    
+    <!-- גאולה ואחדות -->
+    <div id="geula" class="tab-content">
+        <div class="section-title">🕊️ גאולה ואחדות</div>
+        
+        <div class="single-button">
+            <div class="power-button gold" onclick="startProcess('unity')">
+                <span class="button-icon">💛</span>
+                <div class="button-title">עם ישראל כאיש אחד בלב אחד</div>
+            </div>
+        </div>
+        
+        <div class="single-button">
+            <div class="power-button" onclick="startProcess('ranHome')">
+                <span class="button-icon">🏠</span>
+                <div class="button-title">רן גואילי חוזר הביתה</div>
+            </div>
+        </div>
+        
+        <div class="single-button">
+            <div class="power-button mint" onclick="startProcess('allReturn')">
+                <span class="button-icon">✈️</span>
+                <div class="button-title">כל היהודים שבים לישראל</div>
+            </div>
+        </div>
+        
+        <div class="single-button">
+            <div class="power-button gold" onclick="startProcess('mashiach')">
+                <span class="button-icon">👑</span>
+                <div class="button-title">המשיח כבר כאן</div>
+            </div>
+        </div>
+        
+        <div class="single-button">
+            <div class="power-button" onclick="startProcess('yichud')">
+                <span class="button-icon">🔯</span>
+                <div class="button-title">יחוד הקב״ה עם שכינתו</div>
+            </div>
+        </div>
+        
+        <div class="single-button">
+            <div class="power-button mint" onclick="startProcess('deleteWars')">
+                <span class="button-icon">☮️</span>
+                <div class="button-title">מחיקת מלחמות → וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ</div>
+            </div>
+        </div>
+        
+        <div class="single-button">
+            <div class="power-button gold" onclick="startProcess('achishena')">
+                <span class="button-icon">⚡</span>
+                <div class="button-title">אחישנה - זירוז הגאולה</div>
+            </div>
+        </div>
+        
+        <div class="single-button">
+            <div class="power-button" onclick="startProcess('finalHei')">
+                <span class="button-icon">ה</span>
+                <div class="button-title">שאות ה' האחרונה שבשם הוי"ה</div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- מגלות לגאולה -->
+    <div id="galut" class="tab-content">
+        <div class="section-title">🌅 מגלות לגאולה</div>
+        
+        <div class="single-button">
+            <div class="power-button gold" onclick="startProcess('galutToGeula')">
+                <span class="button-icon">🌅</span>
+                <div class="button-title">הסרת הגלות → גאולת הדעת</div>
+            </div>
+        </div>
+        
+        <div class="single-button">
+            <div class="power-button" onclick="startProcess('exileMind')">
+                <span class="button-icon">🧠</span>
+                <div class="button-title">הסרת גלות המחשבה</div>
+            </div>
+        </div>
+        
+        <div class="single-button">
+            <div class="power-button mint" onclick="startProcess('exileHeart')">
+                <span class="button-icon">💜</span>
+                <div class="button-title">הסרת גלות הלב</div>
+            </div>
+        </div>
+        
+        <div class="single-button">
+            <div class="power-button gold" onclick="startProcess('exileSoul')">
+                <span class="button-icon">✨</span>
+                <div class="button-title">הסרת גלות הנשמה</div>
+            </div>
+        </div>
+        
+        <div class="single-button">
+            <div class="power-button" onclick="startProcess('freedomMind')">
+                <span class="button-icon">🕊️</span>
+                <div class="button-title">חירות הדעת</div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- תיקון הדיבור -->
+    <div id="dibur" class="tab-content">
+        <div class="section-title">💬 תיקון הדיבור</div>
+        
+        <div class="single-button">
+            <div class="power-button gold" onclick="startProcess('lashonTov')">
+                <span class="button-icon">💬</span>
+                <div class="button-title">הסרת לשון הרע → דיבור טוב</div>
+            </div>
+        </div>
+        
+        <div class="single-button">
+            <div class="power-button" onclick="startProcess('breath')">
+                <span class="button-icon">🌬️</span>
+                <div class="button-title">הסרת הבל פה לא נעים → הבל פה נעים</div>
+            </div>
+        </div>
+        
+        <div class="single-button">
+            <div class="power-button mint" onclick="startProcess('holyWords')">
+                <span class="button-icon">📜</span>
+                <div class="button-title">דיבור קדוש וטהור</div>
+            </div>
+        </div>
+        
+        <div class="single-button">
+            <div class="power-button gold" onclick="startProcess('blessings')">
+                <span class="button-icon">🙏</span>
+                <div class="button-title">פה מלא ברכות</div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- הלכות ומצוות -->
+    <div id="mitzvot" class="tab-content">
+        <div class="section-title">✨ הלכות ומצוות</div>
+        
+        <div class="single-button">
+            <div class="power-button gold" onclick="startProcess('halachot')">
+                <span class="button-icon">📖</span>
+                <div class="button-title">קיום הלכות - הולכת האור</div>
+            </div>
+        </div>
+        
+        <div class="single-button">
+            <div class="power-button" onclick="startProcess('mitzvot')">
+                <span class="button-icon">🤝</span>
+                <div class="button-title">קיום מצוות - צוותא</div>
+            </div>
+        </div>
+        
+        <div class="single-button">
+            <div class="power-button mint" onclick="startProcess('torah')">
+                <span class="button-icon">📜</span>
+                <div class="button-title">לימוד תורה לשמה</div>
+            </div>
+        </div>
+        
+        <div class="single-button">
+            <div class="power-button gold" onclick="startProcess('tefila')">
+                <span class="button-icon">🙏</span>
+                <div class="button-title">תפילה בכוונה</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            document.getElementById(tabId).classList.add('active');
+            event.target.classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        function goToGeula() {
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            document.getElementById('geula').classList.add('active');
+            document.querySelectorAll('.tab-btn')[1].classList.add('active');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        const geulaData = {
+            unity: {
+                name: 'אחדות ישראל',
+                stages: [
+                    'מתחבר/ת לכל עם ישראל...',
+                    'מרגיש/ה את כל הנשמות...',
+                    'מוחק/ת פירוד ומחלוקת...',
+                    'ממיס/ה קירות בין לבבות...',
+                    'מחבר/ת נשמה לנשמה...',
+                    'בונה אהבת חינם...',
+                    'מאחד/ת את כל השבטים...',
+                    'יוצר/ת לב אחד גדול...',
+                    'עם ישראל מתאחד...',
+                    'כאיש אחד בלב אחד!'
+                ],
+                completion: 'עם ישראל מאוחד. כולנו אחד. כולנו אחים. לב אחד גדול.'
+            },
+            ranHome: {
+                name: 'רן גואילי חוזר',
+                stages: [
+                    'שולח/ת אור לרן גואילי...',
+                    'מחזק/ת את נשמתו...',
+                    'פותח/ת שערי שמיים...',
+                    'מבקש/ת רחמים...',
+                    'שולח/ת מלאכי שמירה...',
+                    'סולל/ת דרך הביתה...',
+                    'מאיר/ה את הנתיב...',
+                    'מחבר/ת למשפחה...',
+                    'פותח/ת דלתות...',
+                    'רן גואילי חוזר הביתה!'
+                ],
+                completion: 'רן גואילי חוזר הביתה בשלום. לחיבוק של המשפחה. עכשיו.'
+            },
+            allReturn: {
+                name: 'קיבוץ גלויות',
+                stages: [
+                    'קורא/ת לכל היהודים בעולם...',
+                    'מעורר/ת געגועים לארץ...',
+                    'פותח/ת שערי הארץ...',
+                    'מכין/ה מקום לכולם...',
+                    'שולח/ת קריאה לשיבה...',
+                    'מחבר/ת נשמות לאדמה...',
+                    'מקבץ/ת גלויות...',
+                    'כולם באים הביתה...',
+                    'הארץ מתמלאת...',
+                    'כל היהודים בישראל!'
+                ],
+                completion: 'כל היהודים שבים לארץ ישראל. הגלות נגמרת. כולם בבית.'
+            },
+            mashiach: {
+                name: 'משיח',
+                stages: [
+                    'פותח/ת את הלב למשיח...',
+                    'מזכך/ת את העולם...',
+                    'מסיר/ה מסכים...',
+                    'מגלה את האור הגנוז...',
+                    'מכין/ה את העולם...',
+                    'קורא/ת למשיח...',
+                    'המשיח מתגלה...',
+                    'הגאולה כאן...',
+                    'העולם משתנה...',
+                    'המשיח כבר כאן!'
+                ],
+                completion: 'המשיח כבר כאן. הגאולה מתגלה. עולם חדש נולד.'
+            },
+            yichud: {
+                name: 'יחוד קוב״ה ושכינתיה',
+                stages: [
+                    'מתכוון/ת ליחוד קודשא בריך הוא ושכינתיה...',
+                    'מעלה את השכינה מהגלות...',
+                    'מתקן/ת את הפירוד...',
+                    'מחבר/ת עליונים ותחתונים...',
+                    'ממשיך/ה אור אין סוף...',
+                    'מאחד/ת את השם...',
+                    'יחוד י-ה עם ו-ה...',
+                    'השכינה עולה...',
+                    'האור מתגלה...',
+                    'יחוד שלם!'
+                ],
+                completion: 'יחוד קודשא בריך הוא ושכינתיה בייחודא שלים. אור אין סוף מתגלה.'
+            },
+            deleteWars: {
+                name: 'מחיקת מלחמות',
+                stages: [
+                    'מזהה את כל המלחמות בעולם...',
+                    'מוחק/ת שנאה...',
+                    'מוחק/ת אלימות...',
+                    'מוחק/ת מחלוקת...',
+                    'ממיר/ה לאהבה...',
+                    'מתקין/ה ואהבת לרעך כמוך...',
+                    'מפיץ/ה שלום...',
+                    'מחבר/ת לבבות...',
+                    'העולם מתרפא...',
+                    'וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ!'
+                ],
+                completion: 'המלחמות נמחקו. ואהבת לרעך כמוך. אני ה\'. שלום על ישראל ועל כל העולם.'
+            },
+            achishena: {
+                name: 'אחישנה',
+                stages: [
+                    'מתחיל/ה זירוז הגאולה...',
+                    'אחישנה - אני אזרז אותה...',
+                    'מעלה את הניצוצות...',
+                    'מתקן/ת את העולם...',
+                    'מזרז/ת את הזמן...',
+                    'קורא/ת לגאולה לבוא מהר...',
+                    'לא בעתה - אחישנה!...',
+                    'הגאולה מתקרבת...',
+                    'הגאולה ממהרת...',
+                    'אחישנה - הגאולה כאן!'
+                ],
+                completion: 'אחישנה! הגאולה מזורזת. לא בעתה אלא עכשיו. הגאולה באה במהרה.'
+            },
+            finalHei: {
+                name: 'שאות ה׳ האחרונה',
+                stages: [
+                    'מתכוון/ת לשאות ה׳ האחרונה...',
+                    'י - יוד - חכמה עילאה מאירה...',
+                    'ה - הי ראשונה - בינה מתעוררת...',
+                    'ו - וו - ז״א ממשיך אור...',
+                    'ה - הי אחרונה - שכינה, מלכות...',
+                    'שואף/ת את ה׳ האחרונה למעלה...',
+                    'מעלה את השכינה מהגלות...',
+                    'ה׳ אחרונה נשאבת לשם הקדוש...',
+                    'השם הקדוש מתייחד...',
+                    'שאות ה׳ האחרונה הושלמה!'
+                ],
+                completion: 'ה׳ האחרונה נשאבה למקומה בשם הוי״ה. יחוד קודשא בריך הוא ושכינתיה. תיקון שלם.'
+            },
+            galutToGeula: {
+                name: 'מגלות לגאולת הדעת',
+                stages: [
+                    'מזהה את הגלות...',
+                    'גלות הגוף...',
+                    'גלות הנפש...',
+                    'גלות הדעת...',
+                    'מתחיל/ה להסיר...',
+                    'מוחק/ת את הגלות...',
+                    'פותח/ת שערי גאולה...',
+                    'ממלא/ה בדעת אלוקית...',
+                    'הדעת מתגלה...',
+                    'גאולת הדעת!'
+                ],
+                completion: 'הגלות הוסרה. גאולת הדעת מתגלה. דעת אלוקית ממלאת את הנשמה.'
+            },
+            exileMind: {
+                name: 'הסרת גלות המחשבה',
+                stages: [
+                    'מזהה גלות במחשבה...',
+                    'מחשבות של חוסר...',
+                    'מחשבות של פחד...',
+                    'מחשבות של ניתוק...',
+                    'מוחק/ת את הגלות...',
+                    'משחרר/ת את המחשבה...',
+                    'ממלא/ה באור...',
+                    'מחשבות של גאולה...',
+                    'חירות המחשבה...',
+                    'המחשבה חופשית!'
+                ],
+                completion: 'גלות המחשבה הוסרה. המחשבה חופשית, מוארת וגאולה.'
+            },
+            exileHeart: {
+                name: 'הסרת גלות הלב',
+                stages: [
+                    'מזהה גלות בלב...',
+                    'כאב ישן...',
+                    'סגירות...',
+                    'פחד לאהוב...',
+                    'מוחק/ת את הגלות...',
+                    'פותח/ת את הלב...',
+                    'ממלא/ה באהבה...',
+                    'הלב מתרחב...',
+                    'חירות הלב...',
+                    'הלב גאול!'
+                ],
+                completion: 'גלות הלב הוסרה. הלב פתוח, אוהב וגאול.'
+            },
+            exileSoul: {
+                name: 'הסרת גלות הנשמה',
+                stages: [
+                    'מזהה גלות בנשמה...',
+                    'ניתוק מהמקור...',
+                    'שכחת מי אני...',
+                    'חושך רוחני...',
+                    'מוחק/ת את הגלות...',
+                    'מחבר/ת למקור...',
+                    'הנשמה מתעוררת...',
+                    'ממלא/ה באור אין סוף...',
+                    'חירות הנשמה...',
+                    'הנשמה גאולה!'
+                ],
+                completion: 'גלות הנשמה הוסרה. הנשמה מחוברת למקור, מוארת וגאולה.'
+            },
+            freedomMind: {
+                name: 'חירות הדעת',
+                stages: [
+                    'מתחיל/ה תהליך חירות...',
+                    'משחרר/ת כבלים מנטליים...',
+                    'מסיר/ה אמונות מגבילות...',
+                    'פותח/ת את הדעת...',
+                    'מרחיב/ה את התודעה...',
+                    'מחבר/ת לדעת עליונה...',
+                    'ממלא/ה בחכמה...',
+                    'הדעת מתרחבת...',
+                    'חירות מוחלטת...',
+                    'דעת חופשית!'
+                ],
+                completion: 'הדעת חופשית. מרחב אינסופי של תודעה וחכמה.'
+            },
+            lashonTov: {
+                name: 'תיקון הדיבור',
+                stages: [
+                    'מזהה לשון הרע...',
+                    'מוחק/ת רכילות...',
+                    'מנקה דיבורים שליליים...',
+                    'מטהר/ת את הפה...',
+                    'מקדש/ת את הדיבור...',
+                    'מתקין/ה דיבור טוב...',
+                    'ממלא/ה בברכות...',
+                    'הפה מדבר טוב...',
+                    'רק דברים טובים...',
+                    'דיבור טוב בלבד!'
+                ],
+                completion: 'לשון הרע נמחק. הפה מדבר רק טוב. ברכות ודברים חיוביים בלבד.'
+            },
+            breath: {
+                name: 'הבל פה נעים',
+                stages: [
+                    'מזהה הבל פה לא נעים...',
+                    'מנקה את מקור הריח...',
+                    'מטהר/ת את הפה...',
+                    'מנקה חיידקים...',
+                    'מאזן/ת את הפלורה...',
+                    'מתקין/ה ריח נעים...',
+                    'מרענן/ת את הנשימה...',
+                    'הבל פה נקי...',
+                    'ריח טוב ונעים...',
+                    'הבל פה נעים!'
+                ],
+                completion: 'הבל פה נעים ומרענן. נשימה נקייה וטהורה.'
+            },
+            holyWords: {
+                name: 'דיבור קדוש',
+                stages: [
+                    'מתחיל/ה לקדש את הדיבור...',
+                    'מנקה מילים שליליות...',
+                    'מסיר/ה קללות...',
+                    'מטהר/ת את הפה...',
+                    'ממלא/ה במילים קדושות...',
+                    'מחבר/ת דיבור לקדושה...',
+                    'כל מילה - תפילה...',
+                    'כל דיבור - קדושה...',
+                    'הפה מקדש...',
+                    'דיבור קדוש וטהור!'
+                ],
+                completion: 'הדיבור קדוש וטהור. כל מילה יוצרת עולמות של אור.'
+            },
+            blessings: {
+                name: 'פה מלא ברכות',
+                stages: [
+                    'פותח/ת את הפה לברכות...',
+                    'מנקה תלונות...',
+                    'מסיר/ה ביקורת...',
+                    'ממלא/ה בהודיה...',
+                    'מברך/ת את הסביבה...',
+                    'מברך/ת את עצמי...',
+                    'מברך/ת את העולם...',
+                    'ברכות זורמות...',
+                    'שפע ברכות...',
+                    'פה מלא ברכות!'
+                ],
+                completion: 'הפה מלא ברכות. שפע וברכה זורמים לעולם.'
+            },
+            halachot: {
+                name: 'הלכות - הולכת האור',
+                stages: [
+                    'מתחבר/ת להלכה...',
+                    'הלכה - הליכה...',
+                    'הולך/ת באור...',
+                    'כל צעד - אור...',
+                    'כל מעשה - הליכה...',
+                    'ממשיך/ה אור לעולם...',
+                    'ההלכה מאירה...',
+                    'הולך/ת בדרך ה\'...',
+                    'האור מתפשט...',
+                    'הולכת האור!'
+                ],
+                completion: 'קיום הלכות - הולכת האור. כל צעד ממשיך אור אלוקי לעולם.'
+            },
+            mitzvot: {
+                name: 'מצוות - צוותא',
+                stages: [
+                    'מתחבר/ת למצוות...',
+                    'מצווה - צוותא...',
+                    'התחברות לבורא...',
+                    'כל מצווה - חיבור...',
+                    'מתחבר/ת לאין סוף...',
+                    'מתחבר/ת לעם ישראל...',
+                    'מתחבר/ת לנשמה...',
+                    'צוותא שלמה...',
+                    'חיבור מוחלט...',
+                    'מצוות - צוותא!'
+                ],
+                completion: 'קיום מצוות - צוותא. חיבור עמוק לבורא, לעם ישראל ולנשמה.'
+            },
+            torah: {
+                name: 'לימוד תורה',
+                stages: [
+                    'פותח/ת ספר תורה...',
+                    'מתחבר/ת לאותיות...',
+                    'האותיות מאירות...',
+                    'הנשמה לומדת...',
+                    'התורה חודרת...',
+                    'דעת אלוקית...',
+                    'חכמה עליונה...',
+                    'התורה מחיה...',
+                    'לימוד לשמה...',
+                    'תורה אור!'
+                ],
+                completion: 'לימוד תורה לשמה. האור של התורה מאיר את הנשמה והעולם.'
+            },
+            tefila: {
+                name: 'תפילה בכוונה',
+                stages: [
+                    'עומד/ת לתפילה...',
+                    'מכוון/ת את הלב...',
+                    'פותח/ת שערי שמיים...',
+                    'המילים עולות...',
+                    'הנשמה מתפללת...',
+                    'חיבור לבורא...',
+                    'התפילה נשמעת...',
+                    'השערים נפתחים...',
+                    'רצון ה\' נעשה...',
+                    'תפילה התקבלה!'
+                ],
+                completion: 'תפילה בכוונה. השערים נפתחים. התפילה עולה ומתקבלת.'
+            }
+        };
+        
+        function generateOverlays() {
+            let overlaysHTML = '';
+            for (const [key, data] of Object.entries(geulaData)) {
+                overlaysHTML += `
+                    <div class="overlay" id="${key}Overlay">
+                        <button class="close-overlay" onclick="closeOverlay('${key}')">✕</button>
+                        <div class="overlay-content">
+                            <div class="animation-icon" id="${key}Icon">✡️</div>
+                            <div class="animation-text" id="${key}Text">מתחיל/ה...</div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="${key}Progress"></div>
+                            </div>
+                            <button class="install-btn" id="${key}Btn" onclick="runProcess('${key}')">✨ הפעלה</button>
+                            <div class="completion-message" id="${key}Complete">
+                                <p style="font-size: 1.2em; margin-bottom: 10px; color: #D4A574;">✅ הושלם!</p>
+                                <p style="color: #666;">${data.completion}</p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+            document.body.insertAdjacentHTML('beforeend', overlaysHTML);
+        }
+        
+        generateOverlays();
+        
+        function startProcess(type) {
+            document.getElementById(type + 'Overlay').classList.add('active');
+            document.getElementById(type + 'Progress').style.width = '0%';
+            document.getElementById(type + 'Complete').classList.remove('show');
+            document.getElementById(type + 'Btn').disabled = false;
+            document.getElementById(type + 'Btn').textContent = '✨ הפעלה';
+        }
+        
+        function closeOverlay(type) {
+            document.getElementById(type + 'Overlay').classList.remove('active');
+        }
+        
+        function runProcess(type) {
+            const btn = document.getElementById(type + 'Btn');
+            const progress = document.getElementById(type + 'Progress');
+            const text = document.getElementById(type + 'Text');
+            const icon = document.getElementById(type + 'Icon');
+            const stages = geulaData[type].stages;
+            const icons = ['🔍', '✨', '💫', '🌟', '🔮', '💜', '🕊️', '👑', '🔯', '✡️'];
+            
+            btn.disabled = true;
+            btn.textContent = '⏳ פועל...';
+            
+            let stage = 0;
+            const interval = setInterval(() => {
+                if (stage < stages.length) {
+                    progress.style.width = ((stage + 1) * 10) + '%';
+                    text.textContent = stages[stage];
+                    icon.textContent = icons[stage];
+                    stage++;
+                } else {
+                    clearInterval(interval);
+                    document.getElementById(type + 'Complete').classList.add('show');
+                    btn.disabled = false;
+                    btn.textContent = '✨ הפעלה שוב';
+                }
+            }, 4000);
+        }
+    </script>
+</body>
+</html>
